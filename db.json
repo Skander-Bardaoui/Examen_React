@@ -1,0 +1,31 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "Appartement moderne centre-ville",
+      "address": "Paris, France",
+      "price": 250000,
+      "views": 120,
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Villa avec piscine",
+      "address": "Nice, France",
+      "price": 650000,
+      "views": 85,
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Studio étudiant",
+      "address": "Lyon, France",
+      "price": 120000,
+      "views": 200,
+      "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400",
+      "available": false
+    }
+  ]
+}
