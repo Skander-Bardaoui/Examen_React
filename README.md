@@ -1,16 +1,54 @@
-# React + Vite
+<p align="center">
+  <img src="docs/banner.svg" width="100%" alt="React Quiz banner" />
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=61DAFB&center=true&vCenter=true&width=760&lines=Questions%2C+scores+and+state;React+%2B+Zustand+%2B+Zod;A+Vite+exam+project" alt="Typing tagline" />
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <img src="https://img.shields.io/github/languages/top/Skander-Bardaoui/Examen_React?style=flat-square&color=61DAFB" alt="" />
+  <img src="https://img.shields.io/github/stars/Skander-Bardaoui/Examen_React?style=flat-square&color=61DAFB" alt="" />
+  <img src="https://img.shields.io/github/last-commit/Skander-Bardaoui/Examen_React?style=flat-square&color=22D3EE" alt="" />
+  <img src="https://img.shields.io/badge/status-Academic-61DAFB?style=flat-square" alt="" />
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Overview
 
-## React Compiler
+A React quiz application built with Vite. It uses Zustand for state, React Hook Form with Zod validation, React Router for navigation, Bootstrap for layout and a json-server mock backend.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Highlights
 
-## Expanding the ESLint configuration
+- Quiz flow with question navigation
+- Zustand state management
+- Form validation with React Hook Form and Zod
+- React Router navigation
+- json-server mock API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,vite,bootstrap,git&theme=dark&perline=8" alt="Tech stack" />
+</p>
+
+## Getting started
+
+**Prerequisites:** Node.js 20+.
+
+```bash
+npm install
+npm run backend   # json-server on db.json
+npm run dev
+```
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:0A0A0C&height=110&section=footer" alt="footer" width="100%" />
+</p>
+
+<p align="center">
+  Built by <a href="https://github.com/Skander-Bardaoui"><b>Skander Bardaoui</b></a> ·
+  <a href="https://skander-bardaoui.netlify.app/">Portfolio</a> ·
+  <a href="https://github.com/Skander-Bardaoui?tab=repositories">All repositories</a>
+</p>
